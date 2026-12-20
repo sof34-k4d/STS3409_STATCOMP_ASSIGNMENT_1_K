@@ -1,0 +1,8 @@
+column,description,unit
+date,UTC daily date,YYYY-MM-DD
+temperature,Near-surface air temperature,deg C
+precipitation,Total daily precipitation,mm/day
+wind_speed,Near-surface wind speed,m/s
+year,Calendar year,year
+month,Calendar month,1-12
+season,Meteorological season,DJF/MAM/JJA/SON
