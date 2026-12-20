@@ -1,0 +1,13 @@
+name: CompStatsGA1_K
+title: CompStatsGA1_K
+username: sofeak123
+account: sofeak123
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18658552
+appGuid:
+bundleId: 12962632
+url: https://sofeak123.shinyapps.io/CompStatsGA1_K/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
